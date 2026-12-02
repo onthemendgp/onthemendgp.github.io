@@ -23,7 +23,7 @@ GitHub Pages is still switched on as a fallback until early December 2026, but t
 |---|---|---|
 | GitHub organisation `onthemendgp` | Ajmal (Owner), Arun (Owner, invited 17 Nov 2026) | The repo belongs to the organisation, not to a person. The Cloudflare GitHub app is installed on this org for the one repo only |
 | Cloudflare account "On The Mend" | Milinda (Super Admin), Ajmal (Administrator). Asked Milinda on 18 Nov 2026 to add a second Super Admin (a backup login of his own) | Holds only `onthemendgp.com.au` and the Pages project. Created by Milinda; renamed from his default name |
-| Cloudflare account "On The Mend (spare)" | Ajmal | Empty spare made on 17 Nov 2026. Holds a pending copy of the domain and nothing live. Safe to ignore |
+| Cloudflare account "On The Mend (spare)" | Ajmal | Empty spare made on 17 Nov 2026. Its pending copy of the domain was removed on 19 Nov 2026, so it holds nothing. Cloudflare has no self-serve way to delete one account; "Delete user" in My Profile would delete Ajmal's whole login, including his access to the On The Mend, ICO Health Group and Made In Practice accounts, so never use it. Leave it, or ask Cloudflare Support to close it |
 | Crazy Domains (registrar) | Milinda | Know when the domain renews and that auto-renew is on |
 | Google Search Console | Ajmal (verified owner by DNS TXT, 18 Nov 2026); the original owner account verifies by the HTML file `googlec8d9449e37ae1a47.html` | Keep both the TXT record and the HTML file in place |
 
